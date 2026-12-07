@@ -21,7 +21,7 @@
     };
     if ("serviceWorker" in navigator) { window.addEventListener("load", function () { navigator.serviceWorker.register("./sw.js").catch(function () {}); }); }
     (function () {
-      var VERSAO_RODANDO = "20261207.1510";
+      var VERSAO_RODANDO = "20261207.1539";
       fetch("./versao_atual.txt?t=" + Date.now(), { cache: "no-store" })
         .then(function (r) { return r.text(); })
         .then(function (vp) { vp = vp.trim();
